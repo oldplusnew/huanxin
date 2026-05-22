@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>合规服务声明 - 焕新 | 合规个人数字隐私管家</title>
+  <meta name="description" content="焕新合规服务声明：明确服务范围、禁做事项、法律依据，严格依据《个人信息保护法》开展合规服务。">
+  <meta name="keywords" content="合规声明,个人信息保护法,隐私保护合规,焕新合规,服务范围">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#165DFF',
+            'primary-dark': '#0E42D2',
+            accent: '#36CFC9',
+            warning: '#FF7D00',
+            'gray-dark': '#1D2129',
+            'gray-mid': '#4E5969',
+            'gray-light': '#F2F3F5',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-dark font-sans leading-relaxed">
+
+  <!-- ==================== 导航栏 ==================== -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="text-2xl font-bold text-primary transition-colors">焕新</a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html" class="text-gray-dark font-medium hover:text-primary transition-colors">首页</a>
+          <a href="services.html" class="text-gray-dark font-medium hover:text-primary transition-colors">服务套餐</a>
+          <a href="compliance.html" class="text-primary font-bold transition-colors">合规声明</a>
+          <a href="faq.html" class="text-gray-dark font-medium hover:text-primary transition-colors">常见问题</a>
+          <a href="about.html" class="text-gray-dark font-medium hover:text-primary transition-colors">关于我们</a>
+        </div>
+        <button id="menuBtn" class="md:hidden text-gray-dark focus:outline-none" aria-label="打开导航菜单">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden bg-white shadow-lg">
+      <div class="px-4 py-3 space-y-2">
+        <a href="index.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">首页</a>
+        <a href="services.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">服务套餐</a>
+        <a href="compliance.html" class="block py-2 px-3 text-primary font-bold rounded-lg bg-primary/5 transition-colors">合规声明</a>
+        <a href="faq.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">常见问题</a>
+        <a href="about.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">关于我们</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== 页面标题 ==================== -->
+  <section class="pt-28 md:pt-32 pb-8 bg-gradient-to-br from-primary to-blue-500">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">焕新合规服务声明</h1>
+      <p class="text-blue-100 text-lg">合规第一，透明可信</p>
+    </div>
+  </section>
+
+  <!-- ==================== 声明正文 ==================== -->
+  <section class="py-12 md:py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- 一、服务范围界定 -->
+      <div class="mb-12 fade-up">
+        <div class="flex items-center mb-6">
+          <span class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-lg mr-4">1</span>
+          <h2 class="text-2xl font-bold text-gray-dark">服务范围界定</h2>
+        </div>
+        <div class="bg-blue-50 rounded-2xl p-6 md:p-8">
+          <p class="text-gray-mid mb-4">焕新仅提供以下合规服务，所有服务均通过官方通道进行：</p>
+          <ol class="space-y-3">
+            <li class="flex items-start">
+              <span class="bg-primary text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">1</span>
+              <div>
+                <strong class="text-gray-dark">账号找回与注销</strong>
+                <p class="text-gray-mid text-sm mt-1">协助用户找回遗忘的旧账号并进行合规注销，防止账号被盗用泄露隐私。</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <span class="bg-primary text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">2</span>
+              <div>
+                <strong class="text-gray-dark">隐私信息隐藏</strong>
+                <p class="text-gray-mid text-sm mt-1">通过平台官方隐私设置，将公开的个人敏感信息（手机号、住址、邮箱等）设置为隐藏或不公开状态。</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <span class="bg-primary text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">3</span>
+              <div>
+                <strong class="text-gray-dark">内容私密化</strong>
+                <p class="text-gray-mid text-sm mt-1">协助用户将自己发布的内容（博文、动态、相册等）通过平台官方功能设置为私密或仅自己可见状态。</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <span class="bg-primary text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">4</span>
+              <div>
+                <strong class="text-gray-dark">搜索结果压制</strong>
+                <p class="text-gray-mid text-sm mt-1">通过合规的SEO优化方式，降低敏感信息在搜索引擎中的排名，使正面信息优先展示。不涉及任何篡改、删除搜索结果的行为。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- 二、绝对禁做事项 -->
+      <div class="mb-12 fade-up">
+        <div class="flex items-center mb-6">
+          <span class="w-10 h-10 bg-red-500 rounded-lg flex items-center justify-center text-white font-bold text-lg mr-4">2</span>
+          <h2 class="text-2xl font-bold text-gray-dark">绝对禁做事项</h2>
+        </div>
+        <div class="bg-red-50 border-2 border-red-200 rounded-2xl p-6 md:p-8">
+          <p class="text-gray-mid mb-4">以下行为焕新绝对不会从事，如有发现请立即举报：</p>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-red-500 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+              <strong class="text-red-600 text-lg">不从事任何有偿删帖活动</strong>
+              <span class="text-red-500 text-sm ml-2">（违反《网络安全法》第46条）</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-red-500 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+              <strong class="text-red-600 text-lg">不篡改任何平台上的已有内容</strong>
+              <span class="text-red-500 text-sm ml-2">（仅通过官方功能操作用户自己的内容）</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-red-500 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+              <strong class="text-red-600 text-lg">不删除第三方发布的任何信息</strong>
+              <span class="text-red-500 text-sm ml-2">（他人内容需通过平台举报等合规途径处理）</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-red-500 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+              <strong class="text-red-600 text-lg">不承诺100%删除所有内容</strong>
+              <span class="text-red-500 text-sm ml-2">（仅承诺在合规范围内最大化保护隐私）</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 三、法律依据 -->
+      <div class="mb-12 fade-up">
+        <div class="flex items-center mb-6">
+          <span class="w-10 h-10 bg-accent rounded-lg flex items-center justify-center text-white font-bold text-lg mr-4">3</span>
+          <h2 class="text-2xl font-bold text-gray-dark">法律依据</h2>
+        </div>
+        <div class="bg-gray-light rounded-2xl p-6 md:p-8">
+          <p class="text-gray-mid mb-4">焕新的所有服务严格依据以下法律条文开展：</p>
+          <div class="bg-white rounded-xl p-5 mb-4">
+            <h3 class="font-bold text-gray-dark mb-2">《中华人民共和国个人信息保护法》第44条</h3>
+            <p class="text-gray-mid text-sm leading-relaxed">个人对其个人信息的处理享有知情权、决定权，有权限制或者拒绝他人对其个人信息进行处理；法律、行政法规另有规定的除外。</p>
+          </div>
+          <div class="bg-white rounded-xl p-5">
+            <h3 class="font-bold text-gray-dark mb-2">《中华人民共和国个人信息保护法》第47条</h3>
+            <p class="text-gray-mid text-sm leading-relaxed">有下列情形之一的，个人信息处理者应当主动删除个人信息；个人信息处理者未删除的，个人有权请求删除：（一）处理目的已实现、无法实现或者为实现处理目的不再必要；（二）个人信息处理者停止提供产品或者服务，或者保存期限已届满；（三）个人撤回同意；（四）个人信息处理者违反法律、行政法规或者违反约定处理个人信息；（五）法律、行政法规规定的其他情形。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 四、用户责任 -->
+      <div class="mb-12 fade-up">
+        <div class="flex items-center mb-6">
+          <span class="w-10 h-10 bg-warning rounded-lg flex items-center justify-center text-white font-bold text-lg mr-4">4</span>
+          <h2 class="text-2xl font-bold text-gray-dark">用户责任</h2>
+        </div>
+        <div class="bg-orange-50 rounded-2xl p-6 md:p-8">
+          <ul class="space-y-3 text-gray-mid">
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-warning rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              用户需对提交的所有信息的真实性、准确性负责
+            </li>
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-warning rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              用户仅能委托处理属于本人的个人信息，不得委托处理他人信息
+            </li>
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-warning rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              用户应配合焕新提供必要的账号信息和身份验证材料
+            </li>
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-warning rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              用户不得要求焕新从事任何违法活动
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 五、免责声明 -->
+      <div class="mb-12 fade-up">
+        <div class="flex items-center mb-6">
+          <span class="w-10 h-10 bg-gray-mid rounded-lg flex items-center justify-center text-white font-bold text-lg mr-4">5</span>
+          <h2 class="text-2xl font-bold text-gray-dark">免责声明</h2>
+        </div>
+        <div class="bg-gray-light rounded-2xl p-6 md:p-8">
+          <ul class="space-y-3 text-gray-mid">
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-gray-mid rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              因平台规则变更导致无法完成服务项目的，焕新不承担责任，但已收取的费用将按未完成比例退还
+            </li>
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-gray-mid rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              因用户提供虚假信息导致服务失败的，焕新不承担责任且不予退款
+            </li>
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-gray-mid rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              因不可抗力（自然灾害、政策变化等）导致服务无法进行的，焕新不承担责任
+            </li>
+            <li class="flex items-start">
+              <span class="w-2 h-2 bg-gray-mid rounded-full mr-3 mt-2 flex-shrink-0"></span>
+              焕新已完成的合规处理，若因用户本人操作导致隐私信息重新公开的，焕新不承担责任
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 最后更新日期 -->
+      <div class="text-center text-gray-mid/60 text-sm mt-8 fade-up">
+        <p>本声明最后更新日期：2024年1月1日</p>
+        <p class="mt-1">焕新保留对本声明的最终解释权</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="bg-gray-dark text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div class="md:col-span-1">
+          <h3 class="text-2xl font-bold mb-4">焕新</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">清理网络旧痕迹，重拾清爽新人生。国内首个合规个人数字隐私管家。</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">快速导航</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="index.html" class="hover:text-accent transition-colors">首页</a></li>
+            <li><a href="services.html" class="hover:text-accent transition-colors">服务套餐</a></li>
+            <li><a href="compliance.html" class="hover:text-accent transition-colors">合规声明</a></li>
+            <li><a href="faq.html" class="hover:text-accent transition-colors">常见问题</a></li>
+            <li><a href="about.html" class="hover:text-accent transition-colors">关于我们</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">联系我们</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li>客服微信：huanxin-kefu</li>
+            <li>邮箱：support@huanxin.com</li>
+            <li>服务时间：9:00 - 18:00（工作日）</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">微信客服</h4>
+          <img src="https://picsum.photos/120/120?random=compliance-wechat" alt="客服微信二维码" class="w-28 h-28 rounded-lg bg-gray-700">
+          <p class="text-gray-400 text-xs mt-2">扫码添加客服咨询</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-gray-400 text-sm">&copy; 2024 焕新. 保留所有权利.</p>
+        <div class="flex items-center gap-6">
+          <a href="compliance.html" class="text-warning font-bold text-sm hover:underline">《合规服务声明》</a>
+          <a href="compliance.html" class="text-warning font-bold text-sm hover:underline">《隐私政策》</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none hover:bg-primary-dark transition-colors z-50" aria-label="返回顶部">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+    </svg>
+  </button>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > window.innerHeight) {
+        backToTop.classList.remove('opacity-0', 'pointer-events-none');
+        backToTop.classList.add('opacity-100', 'pointer-events-auto');
+      } else {
+        backToTop.classList.add('opacity-0', 'pointer-events-none');
+        backToTop.classList.remove('opacity-100', 'pointer-events-auto');
+      }
+    });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

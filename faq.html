@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>常见问题 - 焕新 | 合规个人数字隐私管家</title>
+  <meta name="description" content="焕新常见问题解答：服务合法性、处理范围、隐私保障、退款政策等，帮您全面了解我们的合规隐私服务。">
+  <meta name="keywords" content="常见问题,隐私清理FAQ,焕新问答,数字隐私服务问题">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#165DFF',
+            'primary-dark': '#0E42D2',
+            accent: '#36CFC9',
+            warning: '#FF7D00',
+            'gray-dark': '#1D2129',
+            'gray-mid': '#4E5969',
+            'gray-light': '#F2F3F5',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* 手风琴动画 */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease-out, padding 0.3s ease;
+    }
+    .faq-answer.open {
+      max-height: 500px;
+      padding-top: 16px;
+      padding-bottom: 4px;
+    }
+    .faq-icon {
+      transition: transform 0.3s ease;
+    }
+    .faq-icon.open {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-dark font-sans leading-relaxed">
+
+  <!-- ==================== 导航栏 ==================== -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="text-2xl font-bold text-primary transition-colors">焕新</a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html" class="text-gray-dark font-medium hover:text-primary transition-colors">首页</a>
+          <a href="services.html" class="text-gray-dark font-medium hover:text-primary transition-colors">服务套餐</a>
+          <a href="compliance.html" class="text-gray-dark font-medium hover:text-primary transition-colors">合规声明</a>
+          <a href="faq.html" class="text-primary font-bold transition-colors">常见问题</a>
+          <a href="about.html" class="text-gray-dark font-medium hover:text-primary transition-colors">关于我们</a>
+        </div>
+        <button id="menuBtn" class="md:hidden text-gray-dark focus:outline-none" aria-label="打开导航菜单">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden bg-white shadow-lg">
+      <div class="px-4 py-3 space-y-2">
+        <a href="index.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">首页</a>
+        <a href="services.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">服务套餐</a>
+        <a href="compliance.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">合规声明</a>
+        <a href="faq.html" class="block py-2 px-3 text-primary font-bold rounded-lg bg-primary/5 transition-colors">常见问题</a>
+        <a href="about.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">关于我们</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== 页面标题 ==================== -->
+  <section class="pt-28 md:pt-32 pb-8 bg-gradient-to-br from-primary to-blue-500">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">常见问题</h1>
+      <p class="text-blue-100 text-lg">关于焕新服务，你可能想知道的</p>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ 列表 ==================== -->
+  <section class="py-12 md:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- FAQ 1 -->
+      <div class="mb-4 fade-up">
+        <button class="faq-btn w-full text-left bg-gray-light hover:bg-gray-200/70 rounded-2xl p-6 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-gray-dark pr-4">你们的服务合法吗？</h3>
+            <svg class="faq-icon w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-gray-mid leading-relaxed">
+            <p>完全合法。焕新的所有服务严格依据《中华人民共和国个人信息保护法》第44条和第47条开展。我们仅提供账号找回注销、隐私信息隐藏、内容私密化、搜索结果压制四项合规服务，全程通过平台官方通道操作，绝不从事任何有偿删帖、篡改内容的违法活动。您可以放心使用。</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="mb-4 fade-up" style="transition-delay: 0.05s">
+        <button class="faq-btn w-full text-left bg-gray-light hover:bg-gray-200/70 rounded-2xl p-6 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-gray-dark pr-4">为什么不能帮我删别人发的帖子？</h3>
+            <svg class="faq-icon w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-gray-mid leading-relaxed">
+            <p>有偿删帖属于违法行为，违反《网络安全法》第46条，情节严重的可能构成犯罪。我们只能处理您本人账号下的内容（如将自己发布的动态设为私密），对于他人发布的信息，建议您通过平台举报功能或法律途径（如向法院提起诉讼）来维护自己的合法权益。焕新可以在合规范围内指导您进行操作。</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="mb-4 fade-up" style="transition-delay: 0.1s">
+        <button class="faq-btn w-full text-left bg-gray-light hover:bg-gray-200/70 rounded-2xl p-6 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-gray-dark pr-4">清理后还会再出现吗？</h3>
+            <svg class="faq-icon w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-gray-mid leading-relaxed">
+            <p>通过焕新合规处理的内容，在正常情况下不会再次出现。但以下情况可能导致信息重新公开：1）您本人后续操作将隐私设置改回公开；2）平台更新隐私政策或进行系统调整；3）同一信息被其他网站或平台转载。建议您选择年度隐私守护套餐，我们会定期巡检并预警，确保隐私持续受保护。</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="mb-4 fade-up" style="transition-delay: 0.15s">
+        <button class="faq-btn w-full text-left bg-gray-light hover:bg-gray-200/70 rounded-2xl p-6 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-gray-dark pr-4">你们会保存我的个人信息吗？</h3>
+            <svg class="faq-icon w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-gray-mid leading-relaxed">
+            <p>绝不会长期保存。我们采取以下措施保障您的数据安全：1）服务过程中，您的所有数据采用银行级加密传输和存储；2）服务完成后，我们会在7个工作日内删除所有用户数据；3）仅保留服务完成确认记录，用于售后保障和合规留痕；4）我们承诺绝不出售、共享或转让您的任何个人信息给第三方。</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="mb-4 fade-up" style="transition-delay: 0.2s">
+        <button class="faq-btn w-full text-left bg-gray-light hover:bg-gray-200/70 rounded-2xl p-6 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-gray-dark pr-4">多久能看到效果？</h3>
+            <svg class="faq-icon w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-gray-mid leading-relaxed">
+            <p>不同套餐的交付时间不同：基础筛查3个工作日、基础清理7个工作日、深度清理15个工作日。部分操作（如账号注销、信息隐藏）在提交后即可看到即时效果；搜索结果压制需要1-3个月逐步生效，因为搜索引擎的索引更新需要时间。服务过程中，我们会实时向您同步处理进度。</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- FAQ 6 -->
+      <div class="mb-4 fade-up" style="transition-delay: 0.25s">
+        <button class="faq-btn w-full text-left bg-gray-light hover:bg-gray-200/70 rounded-2xl p-6 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-gray-dark pr-4">不满意可以退款吗？</h3>
+            <svg class="faq-icon w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-gray-mid leading-relaxed">
+            <p>可以。焕新承诺：如未按约定交付服务内容，将全额退款。具体退款政策如下：1）服务未开始前，可无条件全额退款；2）服务进行中，对未完成的部分按比例退款；3）服务已全部完成但效果未达预期，我们将免费追加一轮优化处理；4）因用户提供虚假信息导致服务失败的，不予退款。退款将在确认后3个工作日内原路返回。</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- 底部引导 -->
+      <div class="mt-12 text-center fade-up">
+        <p class="text-gray-mid mb-4">还有其他问题？欢迎联系客服咨询</p>
+        <!-- 【修改位置】将 href="#" 替换为实际客服微信链接或咨询表单 -->
+        <a href="#" class="btn-primary inline-block bg-primary text-white font-bold py-3 px-8 rounded-xl hover:bg-primary-dark transition-colors">
+          联系客服
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="bg-gray-dark text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div class="md:col-span-1">
+          <h3 class="text-2xl font-bold mb-4">焕新</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">清理网络旧痕迹，重拾清爽新人生。国内首个合规个人数字隐私管家。</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">快速导航</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="index.html" class="hover:text-accent transition-colors">首页</a></li>
+            <li><a href="services.html" class="hover:text-accent transition-colors">服务套餐</a></li>
+            <li><a href="compliance.html" class="hover:text-accent transition-colors">合规声明</a></li>
+            <li><a href="faq.html" class="hover:text-accent transition-colors">常见问题</a></li>
+            <li><a href="about.html" class="hover:text-accent transition-colors">关于我们</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">联系我们</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li>客服微信：huanxin-kefu</li>
+            <li>邮箱：support@huanxin.com</li>
+            <li>服务时间：9:00 - 18:00（工作日）</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">微信客服</h4>
+          <img src="https://picsum.photos/120/120?random=faq-wechat" alt="客服微信二维码" class="w-28 h-28 rounded-lg bg-gray-700">
+          <p class="text-gray-400 text-xs mt-2">扫码添加客服咨询</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-gray-400 text-sm">&copy; 2024 焕新. 保留所有权利.</p>
+        <div class="flex items-center gap-6">
+          <a href="compliance.html" class="text-warning font-bold text-sm hover:underline">《合规服务声明》</a>
+          <a href="compliance.html" class="text-warning font-bold text-sm hover:underline">《隐私政策》</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none hover:bg-primary-dark transition-colors z-50" aria-label="返回顶部">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+    </svg>
+  </button>
+
+  <script>
+    // 移动端菜单
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // 返回顶部
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > window.innerHeight) {
+        backToTop.classList.remove('opacity-0', 'pointer-events-none');
+        backToTop.classList.add('opacity-100', 'pointer-events-auto');
+      } else {
+        backToTop.classList.add('opacity-0', 'pointer-events-none');
+        backToTop.classList.remove('opacity-100', 'pointer-events-auto');
+      }
+    });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // 手风琴 FAQ 切换
+    function toggleFaq(btn) {
+      const answer = btn.querySelector('.faq-answer');
+      const icon = btn.querySelector('.faq-icon');
+      const isOpen = answer.classList.contains('open');
+
+      // 关闭所有其他FAQ
+      document.querySelectorAll('.faq-answer.open').forEach(a => {
+        a.classList.remove('open');
+        a.parentElement.querySelector('.faq-icon').classList.remove('open');
+      });
+
+      // 切换当前FAQ
+      if (!isOpen) {
+        answer.classList.add('open');
+        icon.classList.add('open');
+      }
+    }
+
+    // 滚动动画
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我们 - 焕新 | 合规个人数字隐私管家</title>
+  <meta name="description" content="了解焕新：我们的使命是帮助每个人合法保护自己的数字隐私。由隐私保护专家、法律专家和技术专家组成的团队。">
+  <meta name="keywords" content="关于焕新,隐私保护团队,数字隐私管家,焕新使命">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#165DFF',
+            'primary-dark': '#0E42D2',
+            accent: '#36CFC9',
+            warning: '#FF7D00',
+            'gray-dark': '#1D2129',
+            'gray-mid': '#4E5969',
+            'gray-light': '#F2F3F5',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(22, 93, 255, 0.12);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-dark font-sans leading-relaxed">
+
+  <!-- ==================== 导航栏 ==================== -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="text-2xl font-bold text-primary transition-colors">焕新</a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html" class="text-gray-dark font-medium hover:text-primary transition-colors">首页</a>
+          <a href="services.html" class="text-gray-dark font-medium hover:text-primary transition-colors">服务套餐</a>
+          <a href="compliance.html" class="text-gray-dark font-medium hover:text-primary transition-colors">合规声明</a>
+          <a href="faq.html" class="text-gray-dark font-medium hover:text-primary transition-colors">常见问题</a>
+          <a href="about.html" class="text-primary font-bold transition-colors">关于我们</a>
+        </div>
+        <button id="menuBtn" class="md:hidden text-gray-dark focus:outline-none" aria-label="打开导航菜单">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden bg-white shadow-lg">
+      <div class="px-4 py-3 space-y-2">
+        <a href="index.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">首页</a>
+        <a href="services.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">服务套餐</a>
+        <a href="compliance.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">合规声明</a>
+        <a href="faq.html" class="block py-2 px-3 text-gray-dark rounded-lg hover:bg-gray-light transition-colors">常见问题</a>
+        <a href="about.html" class="block py-2 px-3 text-primary font-bold rounded-lg bg-primary/5 transition-colors">关于我们</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== 页面标题 ==================== -->
+  <section class="pt-28 md:pt-32 pb-8 bg-gradient-to-br from-primary to-blue-500">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">关于焕新</h1>
+      <p class="text-blue-100 text-lg">帮助每个人合法保护自己的数字隐私</p>
+    </div>
+  </section>
+
+  <!-- ==================== 我们的使命 ==================== -->
+  <section class="py-16 md:py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 fade-up">
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-dark mb-6">我们的使命</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-8"></div>
+      </div>
+      <div class="bg-gradient-to-br from-primary/5 to-accent/5 rounded-2xl p-8 md:p-12 text-center fade-up">
+        <svg class="w-16 h-16 text-primary mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+        </svg>
+        <p class="text-xl md:text-2xl text-gray-dark font-medium leading-relaxed max-w-2xl mx-auto">
+          在数字时代，每个人都应该拥有保护自己隐私的权利。焕新的使命是帮助每一位用户<strong class="text-primary">合法、合规、安心</strong>地管理自己的数字痕迹，让隐私保护不再困难。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 我们的理念 ==================== -->
+  <section class="py-16 md:py-24 bg-gray-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 fade-up">
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-dark mb-4">我们的理念</h2>
+        <p class="text-gray-mid text-lg">三大核心原则，指引我们前行</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- 合规第一 -->
+        <div class="card-hover bg-white rounded-2xl p-8 text-center fade-up">
+          <div class="w-20 h-20 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+            <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-dark mb-3">合规第一</h3>
+          <p class="text-gray-mid">严格遵循法律法规，所有操作均通过平台官方通道进行。我们宁可拒绝不合理需求，也绝不触碰法律红线。</p>
+        </div>
+
+        <!-- 隐私至上 -->
+        <div class="card-hover bg-white rounded-2xl p-8 text-center fade-up" style="transition-delay: 0.1s">
+          <div class="w-20 h-20 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+            <svg class="w-10 h-10 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-dark mb-3">隐私至上</h3>
+          <p class="text-gray-mid">我们深知隐私的珍贵。您的数据全程加密存储，服务完成后立即删除，绝不出售或共享给任何第三方。</p>
+        </div>
+
+        <!-- 专业可靠 -->
+        <div class="card-hover bg-white rounded-2xl p-8 text-center fade-up" style="transition-delay: 0.2s">
+          <div class="w-20 h-20 bg-warning/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+            <svg class="w-10 h-10 text-warning" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-dark mb-3">专业可靠</h3>
+          <p class="text-gray-mid">AI智能扫描+人工精准核查双重保障，覆盖主流平台，不遗漏任何高风险内容，确保服务质量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 我们的团队 ==================== -->
+  <section class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 fade-up">
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-dark mb-4">我们的团队</h2>
+        <p class="text-gray-mid text-lg">跨领域专业团队，为您提供全方位保障</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- 隐私保护专家 -->
+        <div class="card-hover bg-gray-light rounded-2xl overflow-hidden fade-up">
+          <!-- 【修改位置】替换 src 为实际团队成员照片 -->
+          <img src="https://picsum.photos/400/240?random=team1" alt="隐私保护专家" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-gray-dark mb-2">隐私保护专家</h3>
+            <p class="text-gray-mid text-sm">深谙各大平台隐私政策和操作流程，能够精准识别您的隐私风险，并提供最优的合规处理方案。</p>
+          </div>
+        </div>
+
+        <!-- 法律专家 -->
+        <div class="card-hover bg-gray-light rounded-2xl overflow-hidden fade-up" style="transition-delay: 0.1s">
+          <!-- 【修改位置】替换 src 为实际团队成员照片 -->
+          <img src="https://picsum.photos/400/240?random=team2" alt="法律专家" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-gray-dark mb-2">法律专家</h3>
+            <p class="text-gray-mid text-sm">精通《个人信息保护法》等法律法规，确保每一步操作都合法合规，为您的权益保驾护航。</p>
+          </div>
+        </div>
+
+        <!-- 技术专家 -->
+        <div class="card-hover bg-gray-light rounded-2xl overflow-hidden fade-up" style="transition-delay: 0.2s">
+          <!-- 【修改位置】替换 src 为实际团队成员照片 -->
+          <img src="https://picsum.photos/400/240?random=team3" alt="技术专家" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-gray-dark mb-2">技术专家</h3>
+            <p class="text-gray-mid text-sm">自主研发AI智能扫描系统，结合大数据分析技术，高效定位全网隐私风险点，快速响应处理。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 联系我们 ==================== -->
+  <section class="py-16 md:py-24 bg-gray-light">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 fade-up">
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-dark mb-4">联系我们</h2>
+        <p class="text-gray-mid text-lg">有任何问题，随时联系我们</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 fade-up">
+        <!-- 微信客服 -->
+        <div class="bg-white rounded-2xl p-6 text-center card-hover">
+          <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 01.213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.295.295a.326.326 0 00.167-.054l1.903-1.114a.864.864 0 01.717-.098 10.16 10.16 0 002.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 014.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178 1.17 1.17 0 01-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 01.598.082l1.584.926a.272.272 0 00.14.047c.134 0 .24-.108.24-.243 0-.06-.023-.118-.039-.174l-.327-1.233a.582.582 0 01-.023-.156.49.49 0 01.201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-7.062-6.122zm-1.72 2.582c.535 0 .969.44.969.982a.976.976 0 01-.969.983.976.976 0 01-.969-.983c0-.542.434-.982.97-.982zm4.842 0c.535 0 .969.44.969.982a.976.976 0 01-.969.983.976.976 0 01-.969-.983c0-.542.434-.982.97-.982z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-dark mb-2">微信客服</h3>
+          <!-- 【修改位置】替换为实际客服微信号 -->
+          <p class="text-gray-mid text-sm mb-3">微信号：huanxin-kefu</p>
+          <!-- 【修改位置】替换 src 为实际客服微信二维码 -->
+          <img src="https://picsum.photos/100/100?random=about-wechat1" alt="客服微信" class="w-24 h-24 rounded-lg mx-auto bg-gray-100">
+          <p class="text-gray-mid/60 text-xs mt-2">扫码添加</p>
+        </div>
+
+        <!-- 邮箱 -->
+        <div class="bg-white rounded-2xl p-6 text-center card-hover">
+          <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-dark mb-2">电子邮箱</h3>
+          <!-- 【修改位置】替换为实际邮箱 -->
+          <p class="text-primary text-sm">support@huanxin.com</p>
+          <p class="text-gray-mid/60 text-xs mt-2">我们会在24小时内回复</p>
+        </div>
+
+        <!-- 服务时间 -->
+        <div class="bg-white rounded-2xl p-6 text-center card-hover">
+          <div class="w-14 h-14 bg-warning/10 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-warning" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-gray-dark mb-2">服务时间</h3>
+          <p class="text-gray-mid text-sm">工作日 9:00 - 18:00</p>
+          <p class="text-gray-mid/60 text-xs mt-2">法定节假日顺延</p>
+        </div>
+      </div>
+
+      <!-- CTA 按钮 -->
+      <div class="text-center mt-12 fade-up">
+        <a href="services.html" class="btn-primary inline-block bg-primary text-white font-bold py-3 px-8 rounded-xl hover:bg-primary-dark transition-colors">
+          查看服务套餐
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="bg-gray-dark text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div class="md:col-span-1">
+          <h3 class="text-2xl font-bold mb-4">焕新</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">清理网络旧痕迹，重拾清爽新人生。国内首个合规个人数字隐私管家。</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">快速导航</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="index.html" class="hover:text-accent transition-colors">首页</a></li>
+            <li><a href="services.html" class="hover:text-accent transition-colors">服务套餐</a></li>
+            <li><a href="compliance.html" class="hover:text-accent transition-colors">合规声明</a></li>
+            <li><a href="faq.html" class="hover:text-accent transition-colors">常见问题</a></li>
+            <li><a href="about.html" class="hover:text-accent transition-colors">关于我们</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">联系我们</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li>客服微信：huanxin-kefu</li>
+            <li>邮箱：support@huanxin.com</li>
+            <li>服务时间：9:00 - 18:00（工作日）</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">微信客服</h4>
+          <img src="https://picsum.photos/120/120?random=about-wechat2" alt="客服微信二维码" class="w-28 h-28 rounded-lg bg-gray-700">
+          <p class="text-gray-400 text-xs mt-2">扫码添加客服咨询</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-gray-400 text-sm">&copy; 2024 焕新. 保留所有权利.</p>
+        <div class="flex items-center gap-6">
+          <a href="compliance.html" class="text-warning font-bold text-sm hover:underline">《合规服务声明》</a>
+          <a href="compliance.html" class="text-warning font-bold text-sm hover:underline">《隐私政策》</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none hover:bg-primary-dark transition-colors z-50" aria-label="返回顶部">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+    </svg>
+  </button>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > window.innerHeight) {
+        backToTop.classList.remove('opacity-0', 'pointer-events-none');
+        backToTop.classList.add('opacity-100', 'pointer-events-auto');
+      } else {
+        backToTop.classList.add('opacity-0', 'pointer-events-none');
+        backToTop.classList.remove('opacity-100', 'pointer-events-auto');
+      }
+    });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
